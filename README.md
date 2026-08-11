@@ -9,6 +9,12 @@ Projeto desenvolvido em Java com o objetivo de praticar lógica de programação
 
 ### Funcionalidades
 
+- Escolha do nome do seu personagem;
+- Menu de status para acompanhar seu progresso;
+- Variedade de finais;
+- Opções de escolhas;
+- Avançar na narrativa de forma dinâmica;
+- 
 ### Como jogar?
 
 1. Execute o projeto
