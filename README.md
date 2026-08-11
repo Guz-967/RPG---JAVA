@@ -14,7 +14,10 @@ Projeto desenvolvido em Java com o objetivo de praticar lógica de programação
 - Variedade de finais;
 - Opções de escolhas;
 - Avançar na narrativa de forma dinâmica;
-- 
+
+<img width="235" height="286" alt="image" src="https://github.com/user-attachments/assets/7cd74ebc-50f4-48d5-8bff-8c33953ee02e" />
+<img width="886" height="219" alt="image" src="https://github.com/user-attachments/assets/b2d6572a-5271-4863-ae4d-483e509577be" />
+
 ### Como jogar?
 
 1. Execute o projeto
