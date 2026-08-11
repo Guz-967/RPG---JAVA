@@ -32,14 +32,7 @@ Projeto desenvolvido em Java com o objetivo de praticar lógica de programação
 ### Tecnologia Utilizada:
 - Java
 
-Imagem do menu pra colocar o nome
-<img width="293" height="113" alt="image" src="https://github.com/user-attachments/assets/9fc3dade-cfa3-4a74-801f-f6f4125f8828" />
+## Autor
 
-Tela que mostra o mês, status e as semanas
-<img width="235" height="286" alt="image" src="https://github.com/user-attachments/assets/7cd74ebc-50f4-48d5-8bff-8c33953ee02e" />
+Desenvolvido por Gustavo como projeto acadêmico do curso Análise e Desenvolvimento de Sistemas para aplicar conceitos e praticar programação em Java.
 
-Tela pra vc digitar sua escolha
-<img width="886" height="219" alt="image" src="https://github.com/user-attachments/assets/b2d6572a-5271-4863-ae4d-483e509577be" />
-
-Trecho da história que vc deve pressionar enter
-<img width="703" height="67" alt="image" src="https://github.com/user-attachments/assets/d25226b4-b325-46be-a8b7-64dae00a6eba" />
