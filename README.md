@@ -18,7 +18,7 @@ Projeto desenvolvido em Java com o objetivo de praticar lógica de programação
 <img width="235" height="286" alt="image" src="https://github.com/user-attachments/assets/7cd74ebc-50f4-48d5-8bff-8c33953ee02e" />
 
 
-### Como jogar?
+## Como jogar?
 
 1. Execute o projeto
 2. Digite o nome do seu personagem
